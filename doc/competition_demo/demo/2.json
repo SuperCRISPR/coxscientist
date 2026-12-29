@@ -1,0 +1,14 @@
+[
+  {
+    "name": "format_fixture_2",
+    "sequences": [
+      {
+        "proteinChain": {
+          "count": 1,
+          "sequence": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        }
+      }
+    ],
+    "conformer_count": 3
+  }
+]

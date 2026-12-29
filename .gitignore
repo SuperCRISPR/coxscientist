@@ -39,3 +39,56 @@ env/
 # OS noise
 .DS_Store
 Thumbs.db
+
+# Python/runtime caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments and local dependency backups
+.venv/
+.venv_*/
+
+# Machine-local caches, model weights, and cloned references
+.cache/
+
+# Generated workflow runs and submission packages
+runs/
+*.zip
+
+# Local credentials and environment files
+.codex
+.env
+.env.*
+!.env.example
+temp_prompt.md
+
+# Large scientific intermediates
+*.xtc
+*.trr
+*.tpr
+*.edr
+*.cpt
+*.gro
+*.pdb
+*.cif
+*.mmcif
+*.npz
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.tar
+*.tar.gz
+
+# Keep project source and review memory versioned; transfer ignored runtime
+# artifacts separately when continuing runs on a new machine.
+
+.review/
+.doc/
+.run_cmd/
+code_submission/
+LOG.md
+current_problem.md
